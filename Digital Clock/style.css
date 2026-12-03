@@ -1,0 +1,33 @@
+body{
+margin: 0;
+background-image:  url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHvCP9ltN5z555821jEuw23tHCnRLCSZnrEq673qBItA&s=10);
+background-size:cover;
+background-repeat:no-repeat;
+background-position:center;
+background-attachment:fixed;
+
+}
+
+#clock-conatianer{
+display: flex;
+
+color:white;
+align-items: center;
+font-size: 6.5rem;
+justify-content: center;
+height: 100vh;
+  font-family: monospace;
+  text-align: center;
+   
+ 
+
+}
+#clock{
+    font-family: monospace;
+    font-weight: bold;
+    background-color: red;
+    backdrop-filter: blur(5px);
+    background-color:hsl(0, 0%, 100%, 0.1);
+    width: 100%;
+
+}
